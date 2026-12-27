@@ -1,0 +1,10 @@
+{
+  "app": "employment",
+  "channel": "dev",
+  "version": "1.0.0",
+  "build": 1,
+  "source": "601766c9e9e64ad51bd0f801e8c20818df062c8c",
+  "androidPackage": "app.workwife.employment.dev",
+  "sha256": "fbc7a70d5fc71dd657d9553f31b38ea9cf8620102e9d8e1d301eca175726dbad",
+  "certificate": "949d37911990e285abdb44671dfbb19572752c30b75dcd97ca0ecedabc1e7578"
+}

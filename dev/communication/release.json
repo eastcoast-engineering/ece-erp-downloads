@@ -1,0 +1,10 @@
+{
+  "app": "communication",
+  "channel": "dev",
+  "version": "1.0.0",
+  "build": 1,
+  "source": "ac87e3ccf259bbd92be0b9a8a5fb1a358b07dcc4",
+  "androidPackage": "app.workwife.communication.dev",
+  "sha256": "e0cc33c7f88bd4148c30a3b638fe05487d8c74f78f8f5474529e14fbbdb62a17",
+  "certificate": "949d37911990e285abdb44671dfbb19572752c30b75dcd97ca0ecedabc1e7578"
+}

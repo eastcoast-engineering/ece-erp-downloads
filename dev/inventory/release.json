@@ -1,0 +1,10 @@
+{
+  "app": "inventory",
+  "channel": "dev",
+  "version": "1.0.0",
+  "build": 1,
+  "source": "24c5fe98880ba18ee64fed46911737fc710172f9",
+  "androidPackage": "app.workwife.inventory.dev",
+  "sha256": "5c30dddda4aead11efcef7d348627a9297cae90e0f7f5300ad75d0c96d667c08",
+  "certificate": "949d37911990e285abdb44671dfbb19572752c30b75dcd97ca0ecedabc1e7578"
+}

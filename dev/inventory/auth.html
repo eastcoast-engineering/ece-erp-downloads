@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>Workwife sign-in complete</title>
+<p>Sign-in complete. You can close this window.</p>
+<script>
+  if (window.opener) {
+    window.opener.postMessage({'flutter-web-auth-2': window.location.href}, window.location.origin);
+    window.close();
+  } else if (window.parent && window.parent !== window) {
+    window.parent.postMessage({'flutter-web-auth-2': window.location.href}, window.location.origin);
+  } else {
+    localStorage.setItem('flutter-web-auth-2', window.location.href);
+    window.close();
+  }
+</script>
+</html>

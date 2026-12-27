@@ -1,0 +1,10 @@
+{
+  "app": "pos",
+  "channel": "dev",
+  "version": "1.0.0",
+  "build": 1,
+  "source": "d7644eeb16a47aebc37c9da3b787d1e6a0a86530",
+  "androidPackage": "app.workwife.pos.dev",
+  "sha256": "77b2bcaf956fb0b11bc432c7f32ba0a32958ba1507c55adaf76b5536da9c401f",
+  "certificate": "949d37911990e285abdb44671dfbb19572752c30b75dcd97ca0ecedabc1e7578"
+}
