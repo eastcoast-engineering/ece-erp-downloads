@@ -4,24 +4,30 @@
   </picture>
 </p>
 
-<h1 align="center">Workwife downloads</h1>
-<p align="center"><strong>Four apps. One account.</strong><br>Choose the tools you need for your working day.</p>
-<p align="center"><a href="#choose-your-app">Downloads</a> · <a href="#install">Installation</a> · <a href="#verify-an-apk">Verification</a> · <a href="https://github.com/eastcoast-engineering/ece-erp-downloads/releases">Release history</a></p>
+<h1 align="center">Workwife apps</h1>
+<p align="center">One account for your working day, from clocking in to closing the register.</p>
+<p align="center"><a href="#choose-your-app">Choose your app</a> · <a href="#install">Install</a> · <a href="#verify-an-apk">Verify an APK</a> · <a href="https://github.com/eastcoast-engineering/ece-erp-downloads/releases">Release history</a></p>
 
-> [!WARNING]
-> **Development preview only.** These builds use the test service. Its address was unavailable during release checks, so you may reach sign-in without being able to connect. Use synthetic test data only. Production is on hold.
+Workwife brings your organisation’s people, messages, sales and stock into one workspace. The mobile apps give you the part of that workspace you need for the job at hand. Install one app or use several with the same Workwife account.
 
 ## Choose your app
 
-| App | What you can do | Android | Apple & Windows |
+**Which app do I need?** If you work at the counter, use **POS** to ring up a sale, **Employment** to request a day off and **Communication** to let your team know who’s covering your shift.
+
+> **Development downloads** · These packages connect to the test environment. Use a test account and sample data. For everyday work, use the version your organisation provides.
+
+| App | Who it’s for and what to do first | Android | Apple & Windows |
 | :-- | :-- | :-- | :-- |
-| <img src="dev/employment/icons/Icon-192.png" width="34" alt=""> **Employment** | Check in, request time off, review payslips and submit expenses. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-employment.apk) · [SHA-256](dev/android/workwife-employment.apk.sha256) | [Open Employment](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/employment/) |
-| <img src="dev/communication/icons/Icon-192.png" width="34" alt=""> **Communication** | Catch up on team conversations, connected inboxes and calendar events. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-communication.apk) · [SHA-256](dev/android/workwife-communication.apk.sha256) | [Open Communication](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/communication/) |
-| <img src="dev/pos/icons/Icon-192.png" width="34" alt=""> **POS** | Open your terminal and manage orders at the counter. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-pos.apk) · [SHA-256](dev/android/workwife-pos.apk.sha256) | [Open POS](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/pos/) |
-| <img src="dev/inventory/icons/Icon-192.png" width="34" alt=""> **Inventory** | Check stock and handle warehouse operations. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-inventory.apk) · [SHA-256](dev/android/workwife-inventory.apk.sha256) | [Open Inventory](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/inventory/) |
+| <img src="dev/employment/icons/Icon-192.png" width="34" alt=""> **Employment** | **For employees.** Check in at your workplace, see how much leave you have left, request time off, review payslips and submit expenses. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-employment.apk) · [SHA-256](dev/android/workwife-employment.apk.sha256) | [Open Employment](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/employment/) |
+| <img src="dev/communication/icons/Icon-192.png" width="34" alt=""> **Communication** | **For everyone on the team.** Start a direct or group chat, reply from a connected mailbox and check your calendar for upcoming events. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-communication.apk) · [SHA-256](dev/android/workwife-communication.apk.sha256) | [Open Communication](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/communication/) |
+| <img src="dev/pos/icons/Icon-192.png" width="34" alt=""> **POS** | **For cashiers and outlet managers.** Choose your assigned terminal, start a cash session, take orders and find completed sales and receipts. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-pos.apk) · [SHA-256](dev/android/workwife-pos.apk.sha256) | [Open POS](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/pos/) |
+| <img src="dev/inventory/icons/Icon-192.png" width="34" alt=""> **Inventory** | **For stockroom and warehouse teams.** Sign in and select your organisation to explore the Inventory workspace. For stock movements, use Inventory in Workwife on the web. | [Download APK](https://github.com/eastcoast-engineering/ece-erp-downloads/raw/refs/heads/dev/dev/android/workwife-inventory.apk) · [SHA-256](dev/android/workwife-inventory.apk.sha256) | [Open Inventory](https://eastcoast-engineering.github.io/ece-erp-downloads/dev/inventory/) |
 
+## Sign in to your workspace
 
-The table tracks the latest development build of each app. For a previous version, choose a tagged release. Your organisation controls which features and records you can use.
+1. Use the email address you use for Workwife. If you’ve received an employment invitation, accept it before looking for your workplace.
+2. Check the organisation shown in **Account**. If you belong to several, choose **Switch organisation** to change workspaces.
+3. Your role determines which records and actions you can use. If an outlet, mailbox or payslip is missing, check your organisation first, then ask your administrator to confirm your access.
 
 ## Install
 
@@ -33,14 +39,13 @@ The table tracks the latest development build of each app. For a previous versio
 
 **Windows** · Open your app link in Microsoft Edge. Select the install icon in the address bar or choose **Apps → Install this site as an app** from the browser menu.
 
-Apple and Windows links install the web application. Native installers are not available yet. Browser permissions and background capabilities vary by device.
+Apple and Windows use installable web apps. Browser permissions and background features vary by device.
 
-## Get oriented
+## Working across apps
 
-- Tap your **avatar** to open Account. Choose **My Account** to update your photo and contact information.
-- Hold your avatar or choose **Switch organisation**. Check the selected workspace before entering any data.
-- Open **Appearance** for your theme or **Notifications** for delivery preferences.
-- Sync your work before choosing **Sign out**.
+Open **Account → My Account** to update your photo or contact details. Save your changes and refresh your profile in the other apps to see them. **Notifications** controls how you receive updates. **Appearance** adjusts the display on this device.
+
+Sync any offline work before switching organisations or signing out.
 
 ## Verify an APK
 
@@ -68,4 +73,4 @@ If a checksum differs, discard the download. For help, email [Workwife](mailto:h
 
 ---
 
-Published by **East Coast Engineering** · This repository distributes compiled apps, checksums and release information. Source code and signing stay private.
+Published by **East Coast Engineering**
